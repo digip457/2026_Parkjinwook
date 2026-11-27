@@ -22,6 +22,7 @@ public class Enemy : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+        currentSprites = downSprites;
     }
     void Update()
     {
@@ -39,20 +40,5 @@ public class Enemy : MonoBehaviour
             else if (rb.linearVelocity.x < 0) { currentSprites = leftSprites; }
             else { currentSprites = rightSprites; }
         }
-
-
-        if (rb.linearVelocity != Vector2.zero)
-        {
-            frameTimer -= Time.deltaTime;
-            if (frameTimer <= 0f)
-            {
-                frameTimer = frameTime;
-                frameIndex += 1;
-                if (frameIndex >= currentSprites.Length) { frameIndex = 0; }
-            }
-        }
-        else { frameIndex = 0; }
-        sr.sprite = currentSprites[frameIndex];
     }
 }
-

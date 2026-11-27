@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine.UI;
 public class DialogueBox : MonoBehaviour
 {
     public GameObject panel;
@@ -15,6 +16,7 @@ public class DialogueBox : MonoBehaviour
     private Talk current;
     private int index = 0;
     private bool choosing = false;
+    public Image portraitImage;
     void Update()
     {
         Keyboard kb = Keyboard.current;
@@ -43,6 +45,9 @@ public class DialogueBox : MonoBehaviour
         nameText.text = current.lines[index].speaker;
         bodyText.text = current.lines[index].text;
         bool last = index == current.lines.Length - 1;
+        Sprite face = current.lines[index].portrait;
+        portraitImage.sprite = face;
+        portraitImage.gameObject.SetActive(face != null);
         if (last && current.choice1 != "") { ShowChoices(); }
     }
     void Next()
