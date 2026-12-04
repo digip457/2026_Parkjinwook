@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 using TMPro;
 public class PlayerStats : MonoBehaviour
 {
@@ -10,6 +11,16 @@ public class PlayerStats : MonoBehaviour
         Time.timeScale = 1f;
         Refresh();
     }
+    void Update()   
+    {
+        bool q = Keyboard.current.qKey.wasPressedThisFrame;
+        if (q && GameData.potions > 0 && Time.timeScale > 0f)
+        {
+            GameData.potions -= 1;
+            AddHp(5);
+        }
+    }
+
     public void Refresh()
     {
         string a = "체력 " + GameData.hp + " / " + GameData.maxHp;
