@@ -393,7 +393,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1208040086343421634, guid: 779694cb16f36054aaa00f4082542f01, type: 3}
+  m_Sprite: {fileID: -7837143303477561187, guid: 28bb76d3b17c30c4e8943c826fe39152, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -903,13 +903,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uC624\uB798\uC804 \uC774 \uB9C8\uC744\uC5D0\uB294"
-    portrait: {fileID: 1208040086343421634, guid: 779694cb16f36054aaa00f4082542f01, type: 3}
+    text: "\uC870\uC6A9\uD588\uB358 \uC5B4\uB290 \uB9C8\uC744\uB85C..."
+    portrait: {fileID: -7837143303477561187, guid: 28bb76d3b17c30c4e8943c826fe39152, type: 3}
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uBB34\uC11C\uC6B4 \uC0AC\uB78C\uC774 \uC0B4\uACE0 \uC788\uC5C8\uB2E4..."
-    portrait: {fileID: 8957324059118975939, guid: 3d840cefe8771dd49916ddd2a0bf0867, type: 3}
+    text: "\uBB34\uC11C\uC6B4 \uB0A8\uC790\uAC00 \uD55C \uC544\uC774\uB97C \uB0A9\uCE58\uD558\uC5EC
+      \uAC10\uAE08\uD55C\uB2E4."
+    portrait: {fileID: -4385275368872913568, guid: 80b3dffaf39e01d4dab2a867a2f9734e, type: 3}
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uADF8\uB7EC\uB358 \uC5B4\uB290\uB0A0..."
+    text: "\uB610\uD55C \uB9C8\uC744 \uC0AC\uB78C\uB4E4\uC744 \uAD34\uBB3C\uB85C
+      \uB9CC\uB4E4\uAE30 \uC2DC\uC791\uD558\uB294\uB370...."
     portrait: {fileID: 0}
   picture: {fileID: 831068863}
   nameText: {fileID: 850592256}
