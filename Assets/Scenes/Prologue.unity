@@ -906,13 +906,13 @@ MonoBehaviour:
     text: "\uC870\uC6A9\uD588\uB358 \uC5B4\uB290 \uB9C8\uC744\uB85C..."
     portrait: {fileID: -7837143303477561187, guid: 28bb76d3b17c30c4e8943c826fe39152, type: 3}
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uBB34\uC11C\uC6B4 \uB0A8\uC790\uAC00 \uD55C \uC544\uC774\uB97C \uB0A9\uCE58\uD558\uC5EC
+    text: "\uBB34\uC11C\uC6B4 \uB0A8\uC790\uAC00 \uC5EC\uC8FC\uC778\uACF5\uC744 \uB0A9\uCE58\uD558\uC5EC
       \uAC10\uAE08\uD55C\uB2E4."
     portrait: {fileID: -4385275368872913568, guid: 80b3dffaf39e01d4dab2a867a2f9734e, type: 3}
   - speaker: "\uB098\uB808\uC774\uC158"
     text: "\uB610\uD55C \uB9C8\uC744 \uC0AC\uB78C\uB4E4\uC744 \uAD34\uBB3C\uB85C
       \uB9CC\uB4E4\uAE30 \uC2DC\uC791\uD558\uB294\uB370...."
-    portrait: {fileID: 0}
+    portrait: {fileID: -5727459692325398079, guid: 87167b1da9c594546a233d7544fe6fef, type: 3}
   picture: {fileID: 831068863}
   nameText: {fileID: 850592256}
   bodyText: {fileID: 460298556}

@@ -176,7 +176,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uCE58\uD0A8!"
+  m_text: "\uADF8\uB807\uAC8C \uC5EC\uC8FC\uC778\uACF5\uC740 \uACBD\uCC30\uC11C\uC5D0
+    \uB3C4\uCC29\uD558\uC600\uACE0"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5877bd66869dcfa4e9526f2ed9748f80, type: 2}
   m_sharedMaterial: {fileID: 4520174932126753965, guid: 5877bd66869dcfa4e9526f2ed9748f80, type: 2}
@@ -392,7 +393,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 532282208441007744, guid: b93b29fb28bc1a64fa5161ac1f7f4cda, type: 3}
+  m_Sprite: {fileID: -5476059486474000173, guid: b00e89294d7b0694a9a7fadfa3420761, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -902,18 +903,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uCE58\uD0A8!"
-    portrait: {fileID: 532282208441007744, guid: b93b29fb28bc1a64fa5161ac1f7f4cda, type: 3}
+    text: "\uADF8\uB807\uAC8C \uC5EC\uC8FC\uC778\uACF5\uC740 \uACBD\uCC30\uC11C\uC5D0
+      \uB3C4\uCC29\uD558\uC600\uACE0"
+    portrait: {fileID: -5476059486474000173, guid: b00e89294d7b0694a9a7fadfa3420761, type: 3}
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uC544\uC774 \uB77C\uC774\uD06C \uCE58\uD0A8!"
-    portrait: {fileID: 8420485207997377320, guid: 3fe800452e0c039478d8992eb20a4e79, type: 3}
+    text: "\uB0A9\uCE58\uBC94\uC740 \uCCB4\uD3EC \uB418\uC5C8\uB2E4."
+    portrait: {fileID: -8259300616991052116, guid: 0a881228f134f44468be445778f63572, type: 3}
   - speaker: "\uB098\uB808\uC774\uC158"
-    text: "\uC624\uB298 \uC800\uB141\uC740 \uCE58\uD0A8\uC774\uB2ED!"
-    portrait: {fileID: 0}
+    text: "\uD574\uD53C \uC5D4\uB529!!!"
+    portrait: {fileID: 8795812061518663425, guid: b6b0c5e943b32ac489ce9b77a226ae36, type: 3}
   picture: {fileID: 831068863}
   nameText: {fileID: 850592256}
   bodyText: {fileID: 460298556}
-  nextScene: Prologue
+  nextScene: Title
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
