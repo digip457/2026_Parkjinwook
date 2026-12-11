@@ -5,6 +5,7 @@ public class Door : MonoBehaviour
     public GameObject prompt;
     public DialogueBox dialogueBox;
     public int needKeys = 0;
+    bool isOpened = false;
     public Talk lockedTalk;
     private Transform player;
     void OnTriggerEnter2D(Collider2D other)
@@ -26,12 +27,21 @@ public class Door : MonoBehaviour
     }
     public void Use()
     {
-        Inventory inventory = player.GetComponent<Inventory>();
-        if (inventory.keys >= needKeys)
+        if(isOpened)
         {
-            inventory.UseKey();
             player.position = target.position;
         }
-        else { lockedTalk.Say(); }
+        else
+        {
+            Inventory inventory = player.GetComponent<Inventory>();
+            if (inventory.keys >= needKeys)
+            {
+                inventory.UseKey();
+                isOpened = true;
+                player.position = target.position;
+            }
+            else { lockedTalk.Say(); }
+        }
+
     }
 }

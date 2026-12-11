@@ -838,7 +838,7 @@ MonoBehaviour:
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -906,7 +906,7 @@ MonoBehaviour:
     portrait: {fileID: 1277995819268385455, guid: 35f200491bc16dc499209bb3572bfe5f, type: 3}
   - speaker: "\uB098"
     text: "\uB3C4\uB9DD\uAC00!!!"
-    portrait: {fileID: 1277995819268385455, guid: 35f200491bc16dc499209bb3572bfe5f, type: 3}
+    portrait: {fileID: -814459813275465487, guid: 897bbe66da21f6249a60fcc27f2c607f, type: 3}
   - speaker: "\uB0A9\uCE58\uBC94"
     text: "\uAC70\uAE30\uC11C!!!"
     portrait: {fileID: 2650397027228565218, guid: 3d0f2c673d7883348aa9a2d7d6c99b06, type: 3}
